@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,CRUD operations should work,Create Read Update Delete tested,PASS,"Screenshots/CREATE.jpg; Screenshots/records.jpg; Screenshots/UPDATE.jpg; Screenshots/DELETE.jpg"
+T02,Missing or empty input,Reject missing required fields,HTTP 400 BadRequest returned,PASS,Screenshots/MISSING.jpg
+T03,Constraint violation,Reject negative quantity,HTTP 400 BadRequest returned and record not created,PASS,Screenshots/Negative.jpg
